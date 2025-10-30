@@ -55,6 +55,8 @@ INSERT INTO category(name) VALUES
 ('Biopic'),
 ('Thriller');
 
+
+--La liste des livres à été générée par IA 
 INSERT INTO book (title, description, publication_date, author, id_category)
 VALUES
 ('1984', 'Dystopian novel about surveillance and freedom.', '1949-06-08', 'George Orwell', 1),
